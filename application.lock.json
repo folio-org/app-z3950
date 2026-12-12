@@ -1,12 +1,12 @@
 {
-  "id" : "app-z3950-1.1.0-SNAPSHOT.100200000001910",
+  "id" : "app-z3950-1.1.0-SNAPSHOT.100200000001912",
   "name" : "app-z3950",
-  "version" : "1.1.0-SNAPSHOT.100200000001910",
+  "version" : "1.1.0-SNAPSHOT.100200000001912",
   "description" : "Z39.50 server for FOLIO",
   "modules" : [ {
-    "id" : "mod-z3950-4.4.2-SNAPSHOT.2033",
+    "id" : "mod-z3950-4.4.2-SNAPSHOT.2036",
     "name" : "mod-z3950",
-    "version" : "4.4.2-SNAPSHOT.2033"
+    "version" : "4.4.2-SNAPSHOT.2036"
   } ],
   "uiModules" : [ ],
   "dependencies" : [ {
@@ -15,7 +15,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-z3950-4.4.2-SNAPSHOT.2033",
+    "id" : "mod-z3950-4.4.2-SNAPSHOT.2036",
     "name" : "Z39.50/SRU/SRW server for FOLIO",
     "requires" : [ {
       "id" : "login",
@@ -37,7 +37,7 @@
       } ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-z3950:4.4.2-SNAPSHOT.2033",
+      "dockerImage" : "folioci/mod-z3950:4.4.2-SNAPSHOT.2036",
       "dockerPull" : false,
       "dockerArgs" : {
         "HostConfig" : {
